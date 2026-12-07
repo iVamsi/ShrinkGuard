@@ -13,10 +13,10 @@ java {
 }
 
 kotlin {
-    coreLibrariesVersion = "2.1.0"
+    coreLibrariesVersion = "2.2.0"
     compilerOptions {
-        apiVersion.set(KotlinVersion.KOTLIN_2_1)
-        languageVersion.set(KotlinVersion.KOTLIN_2_1)
+        apiVersion.set(KotlinVersion.KOTLIN_2_2)
+        languageVersion.set(KotlinVersion.KOTLIN_2_2)
     }
 }
 
